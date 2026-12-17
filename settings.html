@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A note about accessibility and display preferences on Fieldnotes.">
+  <title>Settings | Fieldnotes</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Fieldnotes home">
+      <span class="brand-mark" aria-hidden="true">F</span>
+      <span>fieldnotes<span class="brand-period">.</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="article.html">Article</a>
+      <a href="art.html">Art</a>
+      <a href="settings.html" aria-current="page">Settings</a>
+    </nav>
+  </header>
+
+  <main id="main" class="page-wrap inner-page settings-page">
+    <p class="eyebrow"><span class="eyebrow-dot"></span> A more comfortable visit</p>
+    <h1 class="page-title">A few site <em>notes.</em></h1>
+    <p class="page-lede">This is a simple, static practice website. Here’s how its display is designed—and how your device preferences are respected.</p>
+
+    <section class="settings-list" aria-label="Website display information">
+      <article class="setting-row">
+        <div class="setting-icon" aria-hidden="true">Aa</div>
+        <div class="setting-copy"><h2>Readable type</h2><p>Text is sized for comfortable reading, with clear spacing and a strong contrast between the ink and the page.</p></div>
+        <span class="setting-status">DEFAULT</span>
+      </article>
+      <article class="setting-row">
+        <div class="setting-icon setting-icon-contrast" aria-hidden="true">◐</div>
+        <div class="setting-copy"><h2>Color and contrast</h2><p>Color adds warmth, but it isn’t the only way important information is communicated. Links and navigation stay clearly labeled.</p></div>
+        <span class="setting-status">ALWAYS ON</span>
+      </article>
+      <article class="setting-row">
+        <div class="setting-icon setting-icon-motion" aria-hidden="true">≈</div>
+        <div class="setting-copy"><h2>Reduced motion</h2><p>There are no required animations. If your device asks for reduced motion, decorative transitions are minimized.</p></div>
+        <span class="setting-status">DEVICE AWARE</span>
+      </article>
+      <article class="setting-row">
+        <div class="setting-icon setting-icon-keyboard" aria-hidden="true">↹</div>
+        <div class="setting-copy"><h2>Keyboard friendly</h2><p>Use Tab to move through links. A skip link appears when focused so you can jump straight to each page’s content.</p></div>
+        <span class="setting-status">READY</span>
+      </article>
+    </section>
+    <p class="settings-footnote"><span aria-hidden="true">✳</span> These notes describe the current practice site; there are no account settings or saved preferences.</p>
+  </main>
+
+  <footer class="site-footer page-wrap">
+    <span>Made with curiosity and a little bit of CSS.</span>
+    <span>© 2025 Fieldnotes</span>
+  </footer>
+</body>
+</html>
